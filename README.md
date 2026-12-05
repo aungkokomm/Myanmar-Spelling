@@ -10,7 +10,8 @@ Download the latest `MyanmarSpelling-1.3.1.exe` from the [`dist`](dist/) folder 
 
 - Type a Burmese spelling to find matching entries.
 - Results identify whether an entry comes from the spelling book, Wiktionary, or the supplementary word list.
-- Press **Ctrl+Alt+M** to bring up the app. The shortcut is configurable only in the source code; if another application already uses it, the app reports that at startup.
+- When minimized it will stay in Windows tray. Press **Ctrl+Alt+M** to bring up the app. Close button close the app. 
+- The shortcut is configurable only in the source code; if another application already uses it, the app reports that at startup.
 - The app keeps its settings and saved words in the current user's application data directory.
 
 ## Build from source
