@@ -1,0 +1,7 @@
+wiktionary.txt is the list of Burmese page titles from the Myanmar Wiktionary
+(my.wiktionary.org) dump of 2015-09-01, as extracted by the Kanaung wordlists
+project (https://github.com/kanaung/wordlists).
+
+Wiktionary content is available under the Creative Commons
+Attribution-ShareAlike License (CC BY-SA). Words from this list are shown in
+the app with a "Wiktionary" tag.

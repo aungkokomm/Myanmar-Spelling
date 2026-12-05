@@ -1,0 +1,12 @@
+# Rust build output
+/target/
+
+# Keep only the current downloadable release binary in dist.
+/dist/*
+!/dist/*.exe
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
