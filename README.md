@@ -6,7 +6,8 @@ A small Windows desktop app for searching the Myanmar spelling book (မြန�
 
 ## Download
 
-Download the latest `MyanmarSpelling-1.3.1.exe` from the [`dist`](dist/) folder or from the project's GitHub Releases page. The app is built for 64-bit Windows and does not require the Visual C++ Redistributable.
+Download the latest `MyanmarSpelling-1.3.1.exe` from the project's GitHub Releases page. 
+The app is single exe does not require installation or any dependency.
 
 ## Use
 
