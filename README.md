@@ -1,21 +1,51 @@
 # Myanmar Spelling
 
-A small Windows desktop app for searching the Myanmar spelling book (မြန်မာစာလုံးပေါင်းသတ်ပုံကျမ်း). It also searches supplementary Burmese word lists and suggests likely spellings when there is no direct match.
+**Myanmar Spelling** is a lightweight Windows desktop application for looking up words in the official Myanmar spelling book (မြန်မာစာလုံးပေါင်းသတ်ပုံကျမ်း).
+
+In addition to the main spelling dictionary, it searches supplementary Burmese word lists and provides suggestions for likely spellings when an exact match cannot be found.
+
+Designed to be simple, fast, and easy to use, the application offers a convenient offline reference for checking Myanmar spelling.
 
 <img width="334" height="371" alt="image" src="https://github.com/user-attachments/assets/066d6e5c-721f-4852-9d41-4d77a86e584c" />
 
 ## Download
 
-Download the latest `MyanmarSpelling-1.3.1.exe` from the project's GitHub Releases page. 
-The app is single exe does not require installation or any dependency.
+Download the latest version of **Myanmar Spelling** (`MyanmarSpelling-1.3.1.exe`) from the [GitHub Releases](../../releases) page.
 
-## Use
+### Portable & Lightweight
+- **Single executable:** The entire application is distributed as one `.exe` file.
+- **No installation required:** Simply download and run.
+- **Dependency-free:** No additional runtimes, frameworks, or external dependencies need to be installed.
 
-- Type a Burmese spelling to find matching entries.
-- Results identify whether an entry comes from the spelling book, Wiktionary, or the supplementary word list.
-- When minimized it will stay in Windows tray. Press **Ctrl+Alt+M** to bring up the app. Close button close the app. 
-- The shortcut is configurable only in the source code; if another application already uses it, the app reports that at startup.
-- The app keeps its settings and saved words in the current user's application data directory.
+Download, launch, and start checking Myanmar spelling!
+
+## Usage
+
+- **Search:** Enter a Burmese word to find matching entries.
+- **Search sources:** Results indicate whether an entry comes from the official spelling book, Wiktionary, or supplementary word lists.
+- **System tray:** Minimizing the application sends it to the Windows system tray, allowing it to continue running in the background.
+- **Global shortcut:** Press `Ctrl + Alt + M` to bring the application back to the foreground from the system tray.
+- **Close behavior:** The window's Close button exits the application rather than minimizing it to the tray.
+- **Shortcut configuration:** The global shortcut can currently be changed only in the source code. If the shortcut is already registered by another application, Myanmar Spelling reports the conflict at startup.
+- **Application data:** Settings and saved words are stored in the current Windows user's application data directory.
+
+
+## Keyboard Shortcuts
+
+Myanmar Spelling includes convenient keyboard shortcuts to make everyday use faster and easier.
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl + T` | Toggle Always on Top |
+| `Ctrl + +` | Increase Text Size |
+| `Ctrl + -` | Decrease Text Size |
+| `Ctrl + Alt + M` | Bring Application to Foreground |
+| `F1` | Open About |
+
+**Tip:** Use the text-size shortcuts to adjust the display according to your reading preference.
+
 
 ## Build from source
 
