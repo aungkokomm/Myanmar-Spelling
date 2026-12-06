@@ -34,8 +34,6 @@ Download, launch, and start checking Myanmar spelling!
 
 Myanmar Spelling includes convenient keyboard shortcuts to make everyday use faster and easier.
 
-## Keyboard Shortcuts
-
 | Shortcut | Action |
 |---|---|
 | `Ctrl + T` | Toggle Always on Top |
